@@ -29,7 +29,7 @@ def test_load_normal_template():
     assert len(res.placeholders) == 3
     assert "单段概括" in res.placeholders[0]
     assert "具体研讨主题" in res.placeholders[1]
-    assert "推进基调" in res.placeholders[2]
+    assert "后续方向" in res.placeholders[2]
 
 
 def test_load_agenda_template():
@@ -45,7 +45,7 @@ def test_load_agenda_template():
     assert len(res.placeholders) == 2
     assert "单段概括" in res.placeholders[0]
     agenda_placeholder = res.placeholders[1]
-    assert "以现场审定的有效议题清单为主线逐个议题闭环展开" in agenda_placeholder
+    assert "按实际讨论的议题逐个梳理" in agenda_placeholder
     assert "### 要点梳理" in agenda_placeholder
     assert "### 结论共识" in agenda_placeholder
     assert "\n" in agenda_placeholder  # 确实验证了跨行换行完整保留
