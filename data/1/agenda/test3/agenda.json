@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "theme": "小艺语音技术委员会第16次例会（05/13 周三 14:15-16:00）",
+    "attendees": "召集人：路云飞；管理员：王贤锐；固定与会人（部分，共85人）：路云飞、洪琪琛、刘作桢、丁建邦、凌雪、赖朝辉、耿杰、陈家胜、梁小伟、陈文韬、徐玥、刘朝辞、周径、李聿雯、卢凌峰、姚望、徐立凯、孟迪、于樱晗、梁子厚、李文洁"
+  },
+  "items": [
+    {
+      "seq": "01",
+      "title": "语音大模型中的RL技术洞察",
+      "presenters": ["周径"],
+      "time_range": "14:15-14:40"
+    },
+    {
+      "seq": "02",
+      "title": "Sommelier: Scalable Open Multi-turn Audio Pre-processing for Full-duplex Speech",
+      "presenters": ["张子晗"],
+      "time_range": "14:40-15:05"
+    },
+    {
+      "seq": "03",
+      "title": "Thinking in cocktail party: Chain-of-Thought and",
+      "presenters": ["孙天驰"],
+      "time_range": "15:05-15:30"
+    },
+    {
+      "seq": "04",
+      "title": "Fish Audio S2",
+      "presenters": ["卢凌峰"],
+      "time_range": "15:30-15:55"
+    }
+  ]
+}

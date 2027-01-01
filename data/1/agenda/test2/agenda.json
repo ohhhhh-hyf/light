@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "theme": "智慧域商用发布评审（05/11 周一 19:00-21:00）",
+    "attendees": "管理员：宁钊沂、王昊、魏欣；固定与会人：徐锋、索勋飞、吴友国、王昊、陈启鹏、高建、黄江、何瑄、左飞"
+  },
+  "items": [
+    {
+      "seq": "01",
+      "title": "小艺输入法CeliaKeyboardHM 1.2.2.420补丁版本评审",
+      "presenters": ["赵鑫岳"],
+      "time_range": "19:00-19:15"
+    },
+    {
+      "seq": "02",
+      "title": "小艺输入法云CeliaKeyboardService 1.4.3.300商用版",
+      "presenters": ["於在稳"],
+      "time_range": "19:15-19:30"
+    },
+    {
+      "seq": "03",
+      "title": "小艺慧记CeliaMinutesService 1.4.3.300版本发布商",
+      "presenters": ["武思华"],
+      "time_range": "19:30-19:45"
+    },
+    {
+      "seq": "04",
+      "title": "IDS 3.6.4.300版本商用发布评审",
+      "presenters": ["郑爽"],
+      "time_range": "19:45-20:00"
+    },
+    {
+      "seq": "05",
+      "title": "HAG 3.6.4.300版本商用发布评审",
+      "presenters": ["陈啟锴"],
+      "time_range": "20:00-20:15"
+    },
+    {
+      "seq": "06",
+      "title": "SpeechASR 1.4.4.300商用版本评审",
+      "presenters": ["陆敬怡", "林宇珂"],
+      "time_range": "20:15-20:30"
+    },
+    {
+      "seq": "07",
+      "title": "SpeechTTS 1.4.4.300 & SpeechTTS 1.4.4.301版本",
+      "presenters": ["孙鹤鸣"],
+      "time_range": "20:30-20:45"
+    },
+    {
+      "seq": "08",
+      "title": "HiTranslationService 1.4.3.301版本商用发布评审",
+      "presenters": ["张昊辰"],
+      "time_range": "20:45-21:00"
+    },
+    {
+      "seq": "09",
+      "title": "【HiVisionCloud 3.2.4.310.1】补丁版本，乾坤台需",
+      "presenters": ["贺威"],
+      "time_range": "21:00-21:15"
+    }
+  ]
+}
