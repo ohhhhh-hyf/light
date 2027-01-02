@@ -24,7 +24,7 @@ def test_load_normal_template():
     assert res.text.startswith("# 全文摘要")
     assert "<!-- requirement" not in res.text
     assert "<!-- layout" not in res.text
-    assert res.sections == ["全文摘要", "要点梳理", "结论共识"]
+    assert res.sections == ["全文摘要", "结论共识"]
     assert res.meta.mode == "column_major"
     assert len(res.placeholders) == 3
     assert "单段概括" in res.placeholders[0]
@@ -38,7 +38,7 @@ def test_load_agenda_template():
     assert res.text.startswith("# 全文摘要")
     assert "<!-- requirement" not in res.text
     assert "<!-- layout" not in res.text
-    assert res.sections == ["全文摘要", "议题梳理"]
+    assert res.sections == ["全文摘要"]
     assert res.meta.mode == "topic_major"
 
     # 验证多行方括号占位符解析
@@ -46,8 +46,8 @@ def test_load_agenda_template():
     assert "单段概括" in res.placeholders[0]
     agenda_placeholder = res.placeholders[1]
     assert "按实际讨论的议题逐个梳理" in agenda_placeholder
-    assert "### 要点梳理" in agenda_placeholder
-    assert "### 结论共识" in agenda_placeholder
+    assert "## 要点梳理" in agenda_placeholder
+    assert "## 结论共识" in agenda_placeholder
     assert "\n" in agenda_placeholder  # 确实验证了跨行换行完整保留
 
 
@@ -154,5 +154,5 @@ def test_load_template_with_chinese_name_and_placeholder_files():
     # 4. 读取通用纪要，验证真实内容完备
     res_general = load_template("通用纪要", is_agenda=True, lang="zh")
     assert res_general.meta.mode == "topic_major"
-    assert res_general.sections == ["全文摘要", "议题梳理"]
+    assert res_general.sections == ["全文摘要"]
 
